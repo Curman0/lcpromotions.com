@@ -1,0 +1,1866 @@
+<!doctype html>
+<html lang="hr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Izrada web stranica Zagreb | LC Promotions</title>
+  <meta name="description" content="Izrada web stranica u Zagrebu za obrte i male tvrtke. Jasan, moderan web prilagođen mobitelu. Pogledajte primjer rada i zatražite prijedlog.">
+  <meta name="theme-color" content="#080a10">
+  <link rel="canonical" href="https://www.lcpromotions.hr/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080a10'/%3E%3Cg stroke='%23467cff' stroke-width='7'%3E%3Cpath d='M12 50 24 14M26 50 38 14M40 50 52 14'/%3E%3C/g%3E%3C/svg%3E">
+  <meta property="og:title" content="LC Promotions | Izrada web stranica Zagreb">
+  <meta property="og:description" content="Jasne, moderne web stranice za obrte i male tvrtke.">
+  <meta property="og:image" content="https://www.lcpromotions.hr/images/lc-promotions.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="Logotip LC Promotions">
+  <meta property="og:site_name" content="LC Promotions">
+  <meta property="og:url" content="https://www.lcpromotions.hr/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="hr_HR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;display=swap">
+  <style>
+
+    /* base defaults (previously supplied by Bootstrap) */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box
+    }
+
+    body {
+      line-height: 1.5;
+      -webkit-text-size-adjust: 100%;
+      -webkit-tap-highlight-color: transparent
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      margin-top: 0;
+      margin-bottom: .5rem;
+      font-weight: 500;
+      line-height: 1.2
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 1rem
+    }
+
+    b,
+    strong {
+      font-weight: bolder
+    }
+
+    small {
+      font-size: .875em
+    }
+
+    a {
+      color: #0d6efd
+    }
+
+    img,
+    svg {
+      vertical-align: middle
+    }
+
+    label {
+      display: inline-block
+    }
+
+    button {
+      border-radius: 0
+    }
+
+    input,
+    button,
+    select,
+    optgroup,
+    textarea {
+      margin: 0;
+      font-family: inherit;
+      font-size: inherit;
+      line-height: inherit
+    }
+
+    button,
+    select {
+      text-transform: none
+    }
+
+    button,
+    [type=button],
+    [type=submit] {
+      -webkit-appearance: button
+    }
+
+    textarea {
+      resize: vertical
+    }
+
+    :root {
+      --ink: #080a10;
+      --night: #101522;
+      --blue: #467cff;
+      --pale: #edf1fa;
+      --paper: #f4f7ff;
+      --muted: #596170
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      background: var(--ink);
+      color: var(--pale);
+      font-family: Manrope, Arial, sans-serif
+    }
+
+    .wrap {
+      width: min(1180px, calc(100% - 48px));
+      margin: auto
+    }
+
+    .mono {
+      font: 500 11px "DM Mono", monospace;
+      letter-spacing: .11em;
+      text-transform: uppercase
+    }
+
+    .eyebrow {
+      color: #abc1ff
+    }
+
+    .eyebrow:before {
+      content: "✦ ";
+      color: var(--blue)
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 13px 21px;
+      border-radius: 999px;
+      background: var(--blue);
+      color: white;
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      border: 0;
+      cursor: pointer
+    }
+
+    .topbar {
+      position: absolute;
+      z-index: 2;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .logo {
+      font-weight: 800;
+      letter-spacing: -.06em
+    }
+
+    .logo span {
+      color: var(--blue)
+    }
+
+    .hero {
+      position: relative;
+      display: grid;
+      align-items: center;
+      min-height: 760px;
+      overflow: hidden;
+      background: radial-gradient(circle at 79% 28%, #20469e 0, rgba(32, 70, 158, .42) 14%, transparent 39%), linear-gradient(118deg, #07090f 14%, #111d35 100%)
+    }
+
+    .orb {
+      position: absolute;
+      top: 105px;
+      right: -9vw;
+      width: min(55vw, 700px);
+      aspect-ratio: 1;
+      border: 1px solid rgba(165, 190, 255, .28);
+      border-radius: 50%;
+      box-shadow: 0 0 0 70px rgba(96, 136, 255, .045), 0 0 0 142px rgba(96, 136, 255, .03)
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 840px;
+      padding-top: 56px
+    }
+
+    .hero h1,
+    .heading {
+      letter-spacing: -.07em;
+      line-height: .96
+    }
+
+    .hero h1 {
+      margin: 18px 0 24px;
+      font-size: clamp(58px, 8.2vw, 112px);
+      font-weight: 800
+    }
+
+    .hero h1 i,
+    .heading i {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 500
+    }
+
+    .hero p {
+      max-width: 540px;
+      margin: 0 0 31px;
+      color: #cbd4e7;
+      font-size: 18px;
+      line-height: 1.65
+    }
+
+    .hero-foot {
+      position: absolute;
+      bottom: 30px;
+      left: 0;
+      right: 0;
+      color: #aab5cb
+    }
+
+    .statement {
+      padding: 115px 0 105px;
+      background: var(--paper);
+      color: var(--ink)
+    }
+
+    .statement h2 {
+      max-width: 940px;
+      margin: 18px 0 48px;
+      font-size: clamp(41px, 5.8vw, 74px);
+      line-height: 1;
+      letter-spacing: -.07em
+    }
+
+    .statement h2 em {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 500;
+      color: #1f4fa8;
+      white-space: nowrap
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      border-top: 1px solid rgba(8, 10, 16, .16);
+      padding-top: 24px
+    }
+
+    .stat b {
+      display: block;
+      color: #3569c5;
+      font-size: 27px;
+      letter-spacing: -.05em
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 5px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: #5d6471
+    }
+
+    .services {
+      padding: 105px 0;
+      background: var(--night)
+    }
+
+    .heading {
+      margin: 14px 0 42px;
+      font-size: clamp(38px, 5vw, 63px)
+    }
+
+    .service-list {
+      border-top: 1px solid rgba(255, 255, 255, .16)
+    }
+
+    .service {
+      display: grid;
+      grid-template-columns: 80px 1fr minmax(210px, .8fr);
+      gap: 22px;
+      align-items: center;
+      padding: 26px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, .16)
+    }
+
+    .service span {
+      color: #a5b8e4
+    }
+
+    .service h3 {
+      margin: 0;
+      font-size: 20px;
+      letter-spacing: -.04em
+    }
+
+    .service p {
+      margin: 0;
+      color: #bbc5d6;
+      font-size: 14px;
+      line-height: 1.55
+    }
+
+    .work {
+      padding: 112px 0;
+      background: linear-gradient(180deg, #f4f7ff, #e6edff);
+      color: var(--ink)
+    }
+
+    .work-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 32px;
+      margin-bottom: 38px
+    }
+
+    .work-head .heading {
+      margin-bottom: 0
+    }
+
+    .work-head p {
+      max-width: 330px;
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--muted)
+    }
+
+    .case {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      min-height: 470px;
+      background: #fff;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(23, 35, 71, .12)
+    }
+
+    .case-image {
+      position: relative;
+      min-height: 350px;
+      background: #202b42
+    }
+
+    .case-image:before {
+      position: absolute;
+      z-index: 1;
+      left: 22px;
+      top: 20px;
+      content: "QUALIS / WEB PROJEKT";
+      font: 500 10px "DM Mono", monospace;
+      letter-spacing: .12em;
+      color: white
+    }
+
+    .case-image:after {
+      position: absolute;
+      inset: 0;
+      content: "";
+      background: linear-gradient(180deg, rgba(8, 13, 24, .38), transparent 38%)
+    }
+
+    .case-image img {
+      width: 100%;
+      height: 100%;
+      min-height: 350px;
+      display: block;
+      object-fit: cover
+    }
+
+    .case-copy {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      flex-direction: column;
+      padding: 43px
+    }
+
+    .case-copy .mono {
+      color: #526dba
+    }
+
+    .case-copy h3 {
+      margin: 16px 0 10px;
+      font-size: clamp(32px, 4vw, 50px);
+      line-height: 1;
+      letter-spacing: -.07em
+    }
+
+    .case-copy p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.65
+    }
+
+    .case-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      width: 100%;
+      margin: 27px 0;
+      padding-top: 16px;
+      border-top: 1px solid #dce0ea
+    }
+
+    .case-meta small {
+      display: block;
+      color: #6d7586;
+      font: 500 10px "DM Mono", monospace;
+      letter-spacing: .1em;
+      text-transform: uppercase
+    }
+
+    .case-meta strong {
+      display: block;
+      margin-top: 4px;
+      font-size: 13px
+    }
+
+    .case-copy .button {
+      background: var(--ink)
+    }
+
+    .about {
+      position: relative;
+      overflow: hidden;
+      padding: 105px 0;
+      background: var(--ink)
+    }
+
+    .about:before {
+      position: absolute;
+      right: -2vw;
+      top: -50px;
+      content: "LC";
+      font: 500 270px/.8 "Playfair Display", Georgia, serif;
+      color: rgba(90, 125, 231, .08)
+    }
+
+    .about-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.04fr .96fr;
+      gap: 8vw
+    }
+
+    .about p {
+      margin: 20px 0 0;
+      font-size: 18px;
+      line-height: 1.65;
+      color: #d3dbe9
+    }
+
+    .about-box {
+      align-self: end;
+      padding: 28px;
+      border: 1px solid rgba(255, 255, 255, .15);
+      background: #161d2c
+    }
+
+    .about-box p {
+      margin-top: 9px;
+      font-size: 14px;
+      color: #c4cede
+    }
+
+    .contact {
+      padding: 108px 0 28px;
+      background: var(--blue);
+      color: #080c16
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 9vw
+    }
+
+    .contact h2 {
+      max-width: 540px;
+      margin: 17px 0 22px;
+      font-size: clamp(43px, 5.7vw, 70px);
+      line-height: .96;
+      letter-spacing: -.075em
+    }
+
+    .contact-copy>p {
+      max-width: 375px;
+      line-height: 1.65
+    }
+
+    .direct {
+      margin-top: 35px;
+      font-weight: 800
+    }
+
+    .direct a {
+      display: block;
+      width: max-content;
+      margin-top: 8px;
+      color: var(--ink);
+      font-size: 16px;
+      text-decoration: none
+    }
+
+    .form {
+      padding: 27px;
+      background: #f7f8fc
+    }
+
+    .form label {
+      display: block;
+      margin: 0 0 7px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .09em;
+      text-transform: uppercase
+    }
+
+    .form input,
+    .form select,
+    .form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 0 0 17px;
+      border: 1px solid #d5dceb;
+      background: #fff;
+      font: 500 14px Manrope, sans-serif
+    }
+
+    .form textarea {
+      min-height: 100px;
+      resize: vertical
+    }
+
+    .form .button {
+      width: 100%
+    }
+
+    .form .button:disabled {
+      opacity: .65;
+      cursor: wait
+    }
+
+    .form-status {
+      margin: 14px 0 0;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #14693a
+    }
+
+    .form-status:empty {
+      display: none
+    }
+
+    .form-status.error {
+      color: #b3261e
+    }
+
+    @media(max-width:760px) {
+      .wrap {
+        width: min(100% - 36px, 1180px)
+      }
+
+      .topbar {
+        height: 64px
+      }
+
+      .hero {
+        min-height: 680px
+      }
+
+      .hero h1 {
+        font-size: 60px
+      }
+
+      .orb {
+        top: 125px;
+        right: -380px;
+        width: 670px
+      }
+
+      .statement,
+      .services,
+      .work,
+      .about,
+      .contact {
+        padding: 72px 0
+      }
+
+      .stats {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .stat:last-child {
+        grid-column: span 2
+      }
+
+      .service {
+        grid-template-columns: 33px 1fr;
+        gap: 13px
+      }
+
+      .service p {
+        display: none
+      }
+
+      .work-head {
+        display: block
+      }
+
+      .work-head p {
+        margin-top: 20px
+      }
+
+      .case,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 35px
+      }
+
+      .case-image,
+      .case-image img {
+        min-height: 290px
+      }
+
+      .case-copy {
+        padding: 30px 24px
+      }
+
+      .contact .form {
+        margin: 0 -18px
+      }
+    }
+
+    .preview {
+      margin-top: 28px;
+      background: #fff;
+      box-shadow: 0 24px 60px rgba(23, 35, 71, .12);
+      overflow: hidden
+    }
+
+    .preview-bar {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      height: 42px;
+      padding: 0 16px;
+      background: #101522;
+      color: #aab5cb
+    }
+
+    .preview-bar i {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #3a4357
+    }
+
+    .preview-bar span {
+      margin-left: 10px
+    }
+
+    .preview iframe {
+      display: block;
+      width: 100%;
+      height: 760px;
+      border: 0;
+      background: #f7f5f0
+    }
+
+    @media(max-width:760px) {
+      .preview iframe {
+        height: 620px
+      }
+    }
+
+    /* morphing izbornik */
+    .morph {
+      position: fixed;
+      z-index: 50;
+      top: 16px;
+      left: 50%;
+      display: flex;
+      gap: 14px;
+      padding: 5px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      transform: translateX(-50%);
+      transition: transform .6s cubic-bezier(.3, 1.35, .4, 1), opacity .25s, gap .6s cubic-bezier(.3, 1.4, .4, 1), background .4s, border-color .4s, box-shadow .4s
+    }
+
+    .morph.compact {
+      gap: 0;
+      border-color: rgba(171, 193, 255, .3);
+      background: #080a10;
+      box-shadow: 0 0 26px rgba(70, 124, 255, .4), 0 10px 30px rgba(8, 10, 16, .3)
+    }
+
+    .morph.away {
+      visibility: hidden;
+      opacity: 0;
+      transform: translateX(-50%) scale(.3, .6);
+      box-shadow: none;
+      transition: transform .45s cubic-bezier(.5, 0, .8, .4), opacity .35s .08s, visibility 0s .45s
+    }
+
+    .morph a {
+      position: relative;
+      padding: 10px 18px;
+      border-radius: 999px;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 18px;
+      text-decoration: none;
+      white-space: nowrap
+    }
+
+    /* prednji rub ide brze od straznjeg pa se oblik rastegne i skupi */
+    .morph-blob {
+      position: absolute;
+      top: 5px;
+      bottom: 5px;
+      left: var(--l, 50%);
+      right: var(--r, 50%);
+      border-radius: 999px;
+      background: var(--blue);
+      box-shadow: 0 0 18px rgba(70, 124, 255, .75);
+      opacity: 0;
+      transition: left .55s cubic-bezier(.3, 1.3, .4, 1), right .28s cubic-bezier(.3, 1, .4, 1), top .3s, bottom .3s, opacity .3s
+    }
+
+    .morph-blob.on {
+      opacity: 1
+    }
+
+    .morph-blob.back {
+      transition: left .28s cubic-bezier(.3, 1, .4, 1), right .55s cubic-bezier(.3, 1.3, .4, 1), top .3s, bottom .3s, opacity .3s
+    }
+
+    .morph-blob.moving {
+      top: 10px;
+      bottom: 10px
+    }
+
+    .morph :focus-visible,
+    .reveal :focus-visible {
+      outline: 2px solid #abc1ff;
+      outline-offset: 2px
+    }
+
+    /* boje se pretapaju, a svijetleci luk putuje kako se skrola (--p: 0 dolje, 1 gore) */
+    @property --p {
+      syntax: "<number>";
+      inherits: true;
+      initial-value: .5
+    }
+
+    :root {
+      --m: clamp(190px, 31vh, 300px)
+    }
+
+    .hero,
+    main {
+      position: relative;
+      z-index: 1
+    }
+
+    .hero {
+      min-height: calc(640px + var(--m));
+      padding-bottom: var(--m)
+    }
+
+    .hero-foot {
+      bottom: calc(var(--m) + 4px)
+    }
+
+    .statement,
+    .services,
+    .work,
+    .about {
+      position: relative;
+      overflow: hidden;
+      padding-top: 84px;
+      padding-bottom: calc(var(--m) + 20px)
+    }
+
+    main .statement,
+    .work,
+    main .contact {
+      position: relative;
+      margin-top: -1px
+    }
+
+    .melt {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: var(--m);
+      pointer-events: none;
+      background:
+        linear-gradient(transparent calc(80% - var(--p) * 58%), color-mix(in srgb, var(--to) 50%, transparent) calc(90% - var(--p) * 36%), var(--to) 98%),
+        radial-gradient(ellipse calc(62% + var(--p) * 78%) 100% at 50% 100%,
+          var(--to) calc(var(--p) * 66%),
+          var(--mid) calc(9% + var(--p) * 66%),
+          rgba(70, 124, 255, .95) calc(17% + var(--p) * 66%),
+          rgba(70, 124, 255, .35) calc(28% + var(--p) * 63%),
+          rgba(70, 124, 255, 0) calc(42% + var(--p) * 58%)),
+        linear-gradient(rgba(70, 124, 255, 0) calc(58% - var(--p) * 30%), rgba(70, 124, 255, .3) calc(74% - var(--p) * 28%), rgba(70, 124, 255, .95) calc(90% - var(--p) * 26%))
+    }
+
+    .melt-light {
+      --to: var(--paper);
+      --mid: #b4c9ff
+    }
+
+    .melt-night {
+      --to: var(--night);
+      --mid: #1f3f96
+    }
+
+    .melt-ink {
+      --to: var(--ink);
+      --mid: #1b3888
+    }
+
+    .melt-blue {
+      --to: var(--deep);
+      --mid: #5686ff
+    }
+
+    /* footer koji se otkriva ispod stranice */
+    main .contact {
+      padding-top: 84px;
+      padding-bottom: 108px;
+      border-radius: 0 0 44px 44px;
+      box-shadow: 0 1px 0 #c9d8ff, 0 4px 18px rgba(126, 164, 255, .8), 0 16px 90px rgba(70, 124, 255, .75)
+    }
+
+    .reveal {
+      position: sticky;
+      z-index: 0;
+      bottom: 0;
+      padding: 110px 0 28px;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 125%, rgba(70, 124, 255, .5), transparent 62%), #05070c;
+      color: #fff
+    }
+
+    .reveal a:not(.button) {
+      color: #fff;
+      text-decoration: none
+    }
+
+    .reveal a:not(.button):hover {
+      color: #8fb0ff
+    }
+
+    .reveal-lead {
+      margin: 0;
+      font-size: clamp(38px, 5vw, 63px);
+      font-weight: 500;
+      letter-spacing: -.07em;
+      line-height: 1
+    }
+
+    .reveal-lead i {
+      color: #8fb0ff;
+      font-family: "Playfair Display", Georgia, serif
+    }
+
+    .reveal-links {
+      display: flex;
+      gap: 80px;
+      margin-top: 44px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(171, 193, 255, .2)
+    }
+
+    .reveal-links span {
+      display: block;
+      margin-bottom: 8px;
+      color: #8fb0ff
+    }
+
+    .reveal-links a {
+      display: block;
+      padding: 4px 0;
+      font-size: 15px;
+      font-weight: 600
+    }
+
+    .reveal-word {
+      margin: 34px 0 20px;
+      font-size: min(140px, calc((100vw - 48px) / 8.5));
+      font-weight: 800;
+      letter-spacing: -.06em;
+      line-height: 1;
+      white-space: nowrap
+    }
+
+    .reveal-word span {
+      color: var(--blue)
+    }
+
+    .reveal-word b {
+      font-weight: inherit
+    }
+
+    /* slova zabljesnu kad se footer otkrije */
+    .flash .reveal-word b,
+    .flash .reveal-lead {
+      opacity: .1
+    }
+
+    .flash.lit-word .reveal-word b {
+      animation: flash 1.1s calc(var(--i) * 55ms) ease-out both
+    }
+
+    .flash.lit-lead .reveal-lead {
+      animation: flash 1.3s ease-out both
+    }
+
+    @keyframes flash {
+      0% {
+        opacity: .1;
+        text-shadow: none
+      }
+
+      22% {
+        opacity: 1;
+        color: #fff;
+        text-shadow: 0 0 .06em #fff, 0 0 .2em #a9c2ff, 0 0 .5em var(--blue), 0 0 .9em var(--blue)
+      }
+
+      100% {
+        opacity: 1;
+        text-shadow: 0 0 .06em transparent, 0 0 .2em transparent, 0 0 .5em transparent, 0 0 .9em transparent
+      }
+    }
+
+    .reveal-base {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      color: #aab8da;
+      font-size: 12px
+    }
+
+    .contact .eyebrow,
+    .contact .eyebrow:before {
+      color: #fff
+    }
+
+    @media(max-width:760px) {
+      :root {
+        --m: clamp(160px, 25vh, 220px)
+      }
+
+      .morph,
+      .morph.compact {
+        top: auto;
+        bottom: calc(14px + env(safe-area-inset-bottom));
+        gap: 0;
+        border-color: rgba(171, 193, 255, .3);
+        background: #080a10;
+        box-shadow: 0 0 26px rgba(70, 124, 255, .45), 0 10px 30px rgba(8, 10, 16, .35)
+      }
+
+      .morph a {
+        padding: 12px 15px
+      }
+
+      .hero {
+        min-height: calc(660px + var(--m))
+      }
+
+      .statement,
+      .services,
+      .work,
+      .about {
+        padding-top: 56px;
+        padding-bottom: calc(var(--m) + 8px)
+      }
+
+      main .contact {
+        padding-top: 56px;
+        padding-bottom: 72px;
+        border-radius: 0 0 30px 30px
+      }
+
+      .reveal {
+        padding: 84px 0 28px
+      }
+
+      .reveal-links {
+        gap: 36px;
+        margin-top: 34px
+      }
+
+      .reveal-word {
+        font-size: calc((100vw - 36px) / 8.5)
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+
+      .morph,
+      .morph * {
+        animation: none !important;
+        transition: none !important
+      }
+    }
+    /* dorada: citljivost, poravnanje i ujednacen izgled */
+    :root {
+      --cta: #2a5ee8;
+      --radius: 18px
+    }
+
+    section[id] {
+      scroll-margin-top: 0
+    }
+
+    .mono {
+      font-size: 12px;
+      letter-spacing: .08em
+    }
+
+    .eyebrow:before {
+      content: none
+    }
+
+    .button {
+      min-height: 52px;
+      padding: 14px 26px;
+      background: var(--cta);
+      font-size: 15px;
+      font-weight: 700;
+      transition: background .2s, transform .2s
+    }
+
+    .button:hover {
+      background: #1f4fd0
+    }
+
+    .button:active {
+      transform: scale(.98)
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 3px
+    }
+
+    .contact .direct :focus-visible {
+      outline-color: var(--ink)
+    }
+
+    .logo {
+      font-size: 18px;
+      letter-spacing: -.04em
+    }
+
+    .hero-content {
+      max-width: none
+    }
+
+    .hero h1,
+    .heading,
+    .statement h2,
+    .contact h2,
+    .case-copy h3,
+    .reveal-lead {
+      letter-spacing: -.045em;
+      line-height: 1.04;
+      text-wrap: balance
+    }
+
+    .hero h1 {
+      font-size: clamp(56px, 7.6vw, 104px)
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px 28px
+    }
+
+    .text-link {
+      padding: 12px 0;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: rgba(171, 193, 255, .5);
+      text-underline-offset: 6px
+    }
+
+    .text-link:hover {
+      text-decoration-color: #fff
+    }
+
+    .statement h2 {
+      margin-top: 0;
+      font-size: clamp(38px, 5.2vw, 66px)
+    }
+
+    .stat b {
+      font-size: 24px;
+      letter-spacing: -.03em
+    }
+
+    .stat span {
+      max-width: 34ch;
+      font-size: 16px
+    }
+
+    .service {
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      padding: 30px 0
+    }
+
+    .service h3 {
+      font-size: 23px;
+      font-weight: 600;
+      letter-spacing: -.025em
+    }
+
+    .service p {
+      font-size: 16px
+    }
+
+    .work-head p,
+    .case-copy p {
+      font-size: 16px
+    }
+
+    .work-head p {
+      max-width: 400px
+    }
+
+    .case {
+      position: relative;
+      grid-template-columns: 1.5fr 1fr;
+      min-height: 0;
+      border-radius: var(--radius)
+    }
+
+    .shot {
+      display: flex;
+      flex-direction: column;
+      background: #101522
+    }
+
+    .shot-bar {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      height: 36px;
+      padding: 0 16px
+    }
+
+    .shot-bar i {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #3a4357
+    }
+
+    .shot-view {
+      position: relative;
+      flex: 1;
+      min-height: 460px;
+      overflow: hidden;
+      background: #f7f5f0
+    }
+
+    .shot-view iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: var(--w, 1280px);
+      height: var(--h, 860px);
+      border: 0;
+      transform: scale(var(--s, .55));
+      transform-origin: 0 0;
+      pointer-events: none
+    }
+
+    /* cijela kartica vodi na projekt */
+    .case .button:after {
+      position: absolute;
+      inset: 0;
+      content: ""
+    }
+
+    .case .button:active {
+      transform: none
+    }
+
+    .case-copy .button:hover {
+      background: var(--cta)
+    }
+
+    .case-meta small {
+      font-size: 12px;
+      letter-spacing: .06em
+    }
+
+    .case-meta strong {
+      font-size: 15px
+    }
+
+    .about:before {
+      content: none
+    }
+
+    .steps h3 {
+      margin: 8px 0 20px;
+      font-size: 23px;
+      font-weight: 600;
+      letter-spacing: -.025em
+    }
+
+    .steps ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: korak
+    }
+
+    .steps li {
+      display: grid;
+      grid-template-columns: 40px 1fr;
+      padding: 18px 0;
+      border-top: 1px solid rgba(255, 255, 255, .16);
+      counter-increment: korak
+    }
+
+    .steps li:before {
+      grid-row: span 2;
+      content: counter(korak);
+      color: #8fb0ff;
+      font-size: 18px;
+      font-weight: 700
+    }
+
+    .steps b {
+      font-size: 18px;
+      font-weight: 700
+    }
+
+    .steps span {
+      margin-top: 4px;
+      color: #c4cede;
+      font-size: 16px
+    }
+
+    .contact h2 {
+      font-size: clamp(42px, 5.2vw, 66px)
+    }
+
+    .contact-copy>p {
+      max-width: 420px;
+      font-size: 17px
+    }
+
+    .direct a {
+      padding: 4px 0;
+      font-size: 18px
+    }
+
+    .direct a:hover {
+      text-decoration: underline;
+      text-underline-offset: 5px
+    }
+
+    .form {
+      padding: 34px;
+      border-radius: var(--radius);
+      box-shadow: 0 24px 60px rgba(8, 16, 48, .22)
+    }
+
+    .form label {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0;
+      text-transform: none
+    }
+
+    .form label small {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 500
+    }
+
+    .form input,
+    .form select,
+    .form textarea {
+      padding: 13px 14px;
+      margin-bottom: 20px;
+      border-color: #c3ccdf;
+      border-radius: 10px;
+      color: var(--ink);
+      font-size: 16px
+    }
+
+    .form ::placeholder {
+      color: #687083
+    }
+
+    .form input:focus,
+    .form select:focus,
+    .form textarea:focus {
+      border-color: var(--cta);
+      outline: 3px solid rgba(70, 124, 255, .28);
+      outline-offset: 0
+    }
+
+    .form-note {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 14px
+    }
+
+    .form-status {
+      font-size: 16px
+    }
+
+    .reveal-links a {
+      font-size: 16px
+    }
+
+    .reveal-base {
+      font-size: 14px
+    }
+
+    @media(max-width:900px) {
+      .case {
+        grid-template-columns: 1fr;
+        gap: 0
+      }
+    }
+
+    @media(max-width:760px) {
+      .hero h1 {
+        font-size: clamp(46px, 14.6vw, 60px)
+      }
+
+      .stats {
+        grid-template-columns: 1fr
+      }
+
+      .stat:last-child {
+        grid-column: auto
+      }
+
+      .service {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 24px 0
+      }
+
+      .service p {
+        display: block
+      }
+
+      .shot-view {
+        min-height: 430px
+      }
+
+      .contact .form {
+        margin: 0;
+        padding: 24px 20px
+      }
+    }
+
+    /* tamnija plava s bijelim tekstom u kontaktu */
+    :root {
+      --deep: #1c44bd
+    }
+
+    .contact {
+      background: var(--deep);
+      color: #fff;
+      clip-path: inset(0 -100px -160px)
+    }
+
+    .contact .form {
+      color: #080c16
+    }
+
+    .contact-copy>p {
+      color: #dfe7ff
+    }
+
+    .contact .direct a {
+      color: #fff
+    }
+
+    .contact .direct a:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px
+    }
+
+    .contact .direct :focus-visible {
+      outline-color: #fff
+    }
+
+    .form select {
+      padding-right: 42px;
+      appearance: none;
+      -webkit-appearance: none;
+      background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23384563' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E") no-repeat right 16px center
+    }
+
+    .reveal-links {
+      flex-wrap: wrap;
+      gap: 8px 44px
+    }
+
+    @media(max-width:760px) {
+      .reveal-links {
+        flex-direction: column;
+        gap: 4px
+      }
+    }
+
+    /* zbijeniji razmaci */
+    .form {
+      padding: 28px
+    }
+
+    .form label {
+      margin-bottom: 5px
+    }
+
+    .form input,
+    .form select,
+    .form textarea {
+      padding-top: 11px;
+      padding-bottom: 11px;
+      margin-bottom: 15px
+    }
+
+    .form textarea {
+      min-height: 84px
+    }
+
+    main .contact {
+      padding-top: 64px;
+      padding-bottom: 76px
+    }
+
+    main .services,
+    main .about {
+      position: relative;
+      margin-top: -1px
+    }
+
+    .shot-view {
+      min-height: 410px
+    }
+
+    .reveal {
+      padding-top: 84px
+    }
+
+    @media(max-width:760px) {
+      .shot-view {
+        min-height: 430px
+      }
+
+      main .contact {
+        padding-top: 40px;
+        padding-bottom: 52px
+      }
+
+      .reveal {
+        padding-top: 64px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      .button {
+        transition: none
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.lcpromotions.hr/#web",
+      "url": "https://www.lcpromotions.hr/",
+      "name": "LC Promotions",
+      "inLanguage": "hr",
+      "publisher": {
+        "@id": "https://www.lcpromotions.hr/#tvrtka"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.lcpromotions.hr/#tvrtka",
+      "name": "LC Promotions",
+      "url": "https://www.lcpromotions.hr/",
+      "description": "Izrada web stranica u Zagrebu za obrte i male tvrtke.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Zagreb",
+        "addressCountry": "HR"
+      },
+      "image": "https://www.lcpromotions.hr/images/lc-promotions.jpg",
+      "telephone": "+385951206753",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Hrvatska"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Lucas Curman"
+      },
+      "sameAs": [
+        "https://www.instagram.com/lc.promotions/"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Prezentacijska web stranica za obrt ili tvrtku"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "One-page web stranica"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Landing stranica za uslugu ili kampanju"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <nav class="morph" id="izbornik" aria-label="Glavni izbornik">
+    <span class="morph-blob" aria-hidden="true"></span>
+    <a href="#usluge">Usluge</a><a href="#radovi">Radovi</a><a href="#o-meni">O meni</a><a href="#kontakt">Kontakt</a>
+  </nav>
+  <header class="hero" id="vrh">
+    <div class="orb"></div>
+    <div class="topbar wrap">
+      <div class="logo">LC<span>///</span>PROMOTIONS</div>
+    </div>
+    <div class="wrap hero-content">
+      <div class="mono eyebrow">Izrada web stranica u Zagrebu</div>
+      <h1>Web koji osvaja<br><i>na prvi pogled.</i></h1>
+      <p>Izrađujem jasne, moderne web stranice za obrte i male tvrtke koje žele profesionalno predstaviti svoj posao i
+        olakšati klijentima da im se jave.</p>
+      <div class="hero-actions"><a class="button" href="#kontakt">Zatraži prijedlog</a><a class="text-link" href="#radovi">Pogledaj primjer rada</a></div>
+    </div>
+    <div class="melt melt-light" aria-hidden="true"></div>
+  </header>
+  <main>
+    <section class="statement">
+      <div class="wrap">
+        <h2>Vaša web stranica treba objasniti <em>tko ste,</em> što nudite i zašto vam se ljudi trebaju javiti.</h2>
+        <div class="stats">
+          <div class="stat"><b>Jasno</b><span>Usluge i vrijednost vašeg poslovanja na jednom mjestu.</span></div>
+          <div class="stat"><b>Mobilno</b><span>Izgled i sadržaj prilagođeni telefonu, tabletu i računalu.</span></div>
+          <div class="stat"><b>Dostupno</b><span>Kontakt, poziv i upit dostupni u pravom trenutku.</span></div>
+        </div>
+      </div>
+      <div class="melt melt-night" aria-hidden="true"></div>
+    </section>
+    <section class="services" id="usluge">
+      <div class="wrap">
+        <div class="mono eyebrow">Što dobivate</div>
+        <h2 class="heading">Web stranica koja<br><i>radi za vaš posao.</i></h2>
+        <div class="service-list">
+          <article class="service">
+            <h3>Struktura koja vodi posjetitelja</h3>
+            <p>Od prve poruke do kontakta, bez zbunjujućeg sadržaja i nepotrebnih klikova.</p>
+          </article>
+          <article class="service">
+            <h3>Dizajn usklađen s vašim brendom</h3>
+            <p>Moderan izgled, čitljiva tipografija i osjećaj koji odgovara vašem poslovanju.</p>
+          </article>
+          <article class="service">
+            <h3>Do pet jasnih cjelina</h3>
+            <p>Naslovna, usluge, o vama, galerija i kontakt, prema stvarnim potrebama projekta.</p>
+          </article>
+          <article class="service">
+            <h3>Jednostavan sljedeći korak</h3>
+            <p>Vidljiv broj, e-mail i kontakt-obrazac kako bi vas potencijalni klijenti mogli lako pronaći.</p>
+          </article>
+        </div>
+      </div>
+      <div class="melt melt-light" aria-hidden="true"></div>
+    </section>
+    <section class="work" id="radovi">
+      <div class="wrap">
+        <div class="work-head">
+          <div>
+            <div class="mono">Odabrani projekt</div>
+            <h2 class="heading">Salon namještaja,<br><i>predstavljen na webu.</i></h2>
+          </div>
+          <p>Primjer prezentacijske web stranice napravljene za salon namještaja, s jasnim sadržajem, galerijom i
+            jednostavnim putem do kontakta.</p>
+        </div>
+        <article class="case">
+          <div class="shot" aria-hidden="true">
+            <div class="shot-bar"><i></i><i></i><i></i></div>
+            <div class="shot-view"><iframe title="Pregled web stranice QUALIS" src="qualis.html" loading="lazy" scrolling="no" tabindex="-1"></iframe></div>
+          </div>
+          <div class="case-copy">
+            <div class="mono">Prezentacijska web stranica</div>
+            <h3>QUALIS d.o.o.</h3>
+            <p>Moderna stranica za salon namještaja koja naglašava atmosferu brenda, kolekciju proizvoda i
+              kontaktne informacije.</p>
+            <div class="case-meta">
+              <div><small>Fokus</small><strong>Predstavljanje brenda</strong></div>
+              <div><small>Sadržaj</small><strong>Galerija i kontakt</strong></div>
+            </div><a class="button" href="qualis.html" target="_blank" rel="noopener">Otvori stranicu QUALIS</a>
+          </div>
+        </article>
+      </div>
+      <div class="melt melt-ink" aria-hidden="true"></div>
+    </section>
+    <section class="about" id="o-meni">
+      <div class="wrap about-grid">
+        <div>
+          <div class="mono eyebrow">O meni</div>
+          <h2 class="heading">Lucas Curman.</h2>
+          <p>Radim u Zagrebu i student sam digitalnog marketinga na Algebri Bernays, gdje povezujem strateško razmišljanje, kreativnu
+            komunikaciju i razumijevanje digitalnih kanala. Svakom projektu pristupam odgovorno, jasno i s fokusom na
+            rezultat koji ima smisla za klijenta.</p>
+        </div>
+        <div class="steps">
+          <h3>Kako izgleda suradnja</h3>
+          <ol>
+            <li><b>Razgovor</b><span>Prvo upoznajem vaš posao: kome se obraćate, što vas izdvaja i što posjetitelj treba napraviti.</span></li>
+            <li><b>Prijedlog</b><span>Dobivate jasan prijedlog rješenja i sljedećih koraka.</span></li>
+            <li><b>Izrada</b><span>Slažem dizajn i sadržaj, a vi pregledate stranicu i kažete što treba promijeniti.</span></li>
+            <li><b>Objava</b><span>Kad ste zadovoljni, stranica ide na internet.</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="melt melt-blue" aria-hidden="true"></div>
+    </section>
+    <section class="contact" id="kontakt">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <div class="mono eyebrow">Prvi razgovor</div>
+          <h2>Recite mi što vam treba.</h2>
+          <p>Na kratkom prvom razgovoru prolazimo čime se bavite, kome se obraćate i što želite postići web stranicom.
+            Nakon toga dobivate jasan prijedlog rješenja i sljedećih koraka.</p>
+          <div class="direct"><a href="mailto:curman@lcpromotions.hr">curman@lcpromotions.hr</a><a
+              href="tel:+385951206753">095 120 6753</a><a
+              href="https://www.instagram.com/lc.promotions/">@lc.promotions</a></div>
+        </div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/xdezbrzp" method="POST"><input
+            type="hidden" name="_subject" value="Novi upit preko LC Promotions web stranice"><input type="text"
+            name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true"><label for="f-ime">Ime i prezime</label><input id="f-ime" autocomplete="name" required name="name"
+            placeholder="Kako se zovete?"><label for="f-tvrtka">Obrt ili tvrtka <small>(nije obavezno)</small></label><input id="f-tvrtka" autocomplete="organization" name="business"
+            placeholder="Naziv vašeg poslovanja"><label for="f-email">E-mail</label><input id="f-email" autocomplete="email" required type="email" name="email"
+            placeholder="ime@tvrtka.hr"><label for="f-vrsta">Kakav web trebate?</label><select id="f-vrsta" name="project">
+            <option>Prezentacijska web stranica za obrt ili tvrtku</option>
+            <option>One-page web stranica</option>
+            <option>Landing stranica za uslugu ili kampanju</option>
+            <option>Trebam prijedlog</option>
+          </select><label for="f-poruka">Kratko o projektu <small>(nije obavezno)</small></label><textarea id="f-poruka" name="message"
+            placeholder="Čime se bavite i što želite da vaša web stranica postigne?"></textarea><button class="button"
+            type="submit">Pošalji upit</button>
+          <p class="form-note">Vaše podatke koristim samo za odgovor na ovaj upit.</p>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="reveal">
+    <div class="wrap">
+      <div class="reveal-top">
+        <p class="reveal-lead">Imate ideju?<br><i>Pretvorimo je u web.</i></p>
+      </div>
+      <div class="reveal-links">
+        <a href="mailto:curman@lcpromotions.hr">curman@lcpromotions.hr</a><a
+            href="tel:+385951206753">095 120 6753</a><a
+            href="https://www.instagram.com/lc.promotions/">@lc.promotions</a>
+      </div>
+      <div class="reveal-word" aria-hidden="true"><b style="--i:0">L</b><b style="--i:1">C</b><span><b style="--i:2">/</b><b style="--i:3">/</b><b style="--i:4">/</b></span><b style="--i:5">P</b><b style="--i:6">R</b><b style="--i:7">O</b><b style="--i:8">M</b><b style="--i:9">O</b><b style="--i:10">T</b><b style="--i:11">I</b><b style="--i:12">O</b><b style="--i:13">N</b><b style="--i:14">S</b></div>
+      <div class="reveal-base"><span>© 2026 LC Promotions, Zagreb</span><a href="#vrh">Natrag na vrh ↑</a></div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', async e => {
+      e.preventDefault();
+      const form = e.currentTarget;
+      const button = form.querySelector('button[type=submit]');
+      const status = form.querySelector('.form-status');
+      status.textContent = '';
+      status.classList.remove('error');
+      button.disabled = true;
+      button.textContent = 'Šaljem…';
+      try {
+        const res = await fetch(form.action, {method: 'POST', body: new FormData(form), headers: {Accept: 'application/json'}});
+        if (!res.ok) throw new Error(res.status);
+        form.reset();
+        status.textContent = 'Hvala na upitu! Javit ću vam se uskoro.';
+      } catch (err) {
+        status.classList.add('error');
+        status.textContent = 'Upit nije poslan. Pokušajte ponovno ili mi se javite telefonom ili e-mailom.';
+      } finally {
+        button.disabled = false;
+        button.textContent = 'Pošalji upit';
+      }
+    });
+  </script>
+  <script>
+    (() => {
+      const menu = document.getElementById('izbornik');
+      const blob = menu.querySelector('.morph-blob');
+      const links = [...menu.querySelectorAll('a')];
+      const hero = document.getElementById('vrh');
+      const melts = [...document.querySelectorAll('.melt')];
+      const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+      const footer = document.querySelector('.reveal');
+      const page = document.querySelector('main');
+      const parts = [['lit-word', footer.querySelector('.reveal-word')], ['lit-lead', footer.querySelector('.reveal-lead')]];
+      if (!calm) footer.classList.add('flash');
+      let shown = null, timer;
+
+      const place = () => {
+        if (!shown) return;
+        blob.style.setProperty('--l', `${shown.offsetLeft}px`);
+        blob.style.setProperty('--r', `${menu.clientWidth - shown.offsetLeft - shown.offsetWidth}px`);
+      };
+      const show = link => {
+        if (link === shown) return;
+        const from = shown;
+        shown = link;
+        blob.classList.toggle('on', !!link);
+        if (!link) return;
+        blob.classList.toggle('back', !!from && link.offsetLeft < from.offsetLeft);
+        if (from) {
+          blob.classList.add('moving');
+          clearTimeout(timer);
+          timer = setTimeout(() => blob.classList.remove('moving'), 220);
+        }
+        place();
+      };
+      links.forEach(a => {
+        a.addEventListener('pointerenter', e => {if (e.pointerType === 'mouse') show(a)});
+        a.addEventListener('focus', () => show(a));
+        a.addEventListener('blur', () => show(null));
+      });
+      menu.addEventListener('pointerleave', () => show(null));
+      new ResizeObserver(place).observe(menu);
+
+      // umanjeni pregled projekta: sirina kao na racunalu, na uskom ekranu kao na mobitelu
+      const view = document.querySelector('.shot-view');
+      new ResizeObserver(() => {
+        const w = view.clientWidth < 480 ? 390 : 1280;
+        const k = view.clientWidth / w;
+        view.style.setProperty('--w', `${w}px`);
+        view.style.setProperty('--h', `${view.clientHeight / k}px`);
+        view.style.setProperty('--s', k);
+      }).observe(view);
+
+      let queued = false;
+      const level = new Map();
+      const update = () => {
+        queued = false;
+        const vh = innerHeight;
+        menu.classList.toggle('compact', scrollY > 60);
+        menu.classList.toggle('away', hero.getBoundingClientRect().bottom < vh * .85);
+        if (calm) return;
+        // stranica se podigla iznad teksta: zabljesni; footer opet skriven: spremi za sljedeci put
+        const edge = page.getBoundingClientRect().bottom;
+        parts.forEach(([name, el]) => {
+          const r = el.getBoundingClientRect();
+          if (edge < r.top + r.height * .35) footer.classList.add(name);
+          else if (edge > vh) footer.classList.remove(name);
+        });
+        let moving = false;
+        melts.forEach(m => {
+          const r = m.getBoundingClientRect();
+          const goal = Math.min(1, Math.max(0, (vh - r.top) / (vh * .75 + r.height)));
+          const visible = r.bottom > -50 && r.top < vh + 50;
+          // luk malo kasni za skrolanjem pa izgleda tekuce
+          let now = level.get(m) ?? goal;
+          now = !visible || Math.abs(goal - now) < .002 ? goal : now + (goal - now) * .14;
+          if (level.get(m) !== now) m.style.setProperty('--p', now.toFixed(4));
+          level.set(m, now);
+          if (now !== goal) moving = true;
+        });
+        if (moving) queue();
+      };
+      const queue = () => {if (!queued) {queued = true; requestAnimationFrame(update)}};
+      addEventListener('scroll', queue, {passive: true});
+      addEventListener('resize', queue);
+      update();
+
+      // tipkovnica: kad fokus ude u skriveni footer, otkrij ga
+      document.querySelector('.reveal').addEventListener('focusin', e => {
+        if (e.target.matches(':focus-visible')) scrollTo(0, document.documentElement.scrollHeight);
+      });
+    })();
+  </script>
+</body>
+
+</html>
